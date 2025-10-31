@@ -1,0 +1,13 @@
+.topbar{
+	position:fixed;
+	top:0;left:0;right:0;
+	height:var(--bar-height);
+	display:flex;
+	align-items:center;
+	justify-content:space-between;
+	padding:0 1rem;
+	background:var(--bg);
+	box-shadow:var(--shadow);
+	z-index:1000;
+	gap:var(--gap);
+}

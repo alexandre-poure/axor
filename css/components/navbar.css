@@ -1,0 +1,38 @@
+/* Barre de navigation fixe */
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background-color: rgba(0, 0, 0, 0.8);
+  padding: 15px 0;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.3);
+}
+
+/* Liste horizontale */
+.nav-links {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 150px;
+  margin: 0;
+  padding: 0;
+}
+
+/* Liens */
+.nav-links a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 16px;
+  transition: color 0.3s ease;
+}
+
+.nav-links a:hover {
+  color: #427A76;
+}
+
+section {
+  padding: 100px 20px;
+  margin-top: 80px;
+}
